@@ -1,0 +1,57 @@
+body
+{
+  background:linear-gradient(to bottom,#0356c5,#02060e) ;
+  margin: 0;
+  
+
+}
+
+.top-bar
+{
+    background-color: #020617;
+    color: #eaf2ff;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 90px;
+    font-weight: 600;
+    position: fixed;
+}
+
+.top-bar:hover
+{
+    background-color: #b6c5ff;
+}
+.side-bar
+{
+    background-color: #020e2a;
+    left: 10px;
+    bottom: 10px;
+    top: 100px;
+    width: 120px;
+    position:fixed;
+    font-size: 14px;
+    color: #b6c5ff;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+.side-bar:hover{
+    background-color: #02060e;
+}
+.main-center
+{
+    border: #eaf2ff solid 1px;
+    margin-left: 160px;
+    margin-top:110px ;
+    padding: 100%;
+    margin-right: 10px;
+    display: inline-block;
+}
+.second-box
+{
+    background-color: red;
+    border: 10px solid white;
+    
+   
+}
